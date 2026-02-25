@@ -1,0 +1,909 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		25017CAC2F4BDA5800123574 /* SharedAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 25017CAB2F4BDA5800123574 /* SharedAssets.xcassets */; };
+		25017CAD2F4BDA5800123574 /* SharedAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 25017CAB2F4BDA5800123574 /* SharedAssets.xcassets */; };
+		25017CB32F4CD42300123574 /* ShopifyProductEndPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CB22F4CD40400123574 /* ShopifyProductEndPoint.swift */; };
+		25017CB42F4CD42300123574 /* ShopifyProductEndPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CB22F4CD40400123574 /* ShopifyProductEndPoint.swift */; };
+		25017CB62F4CD5BC00123574 /* ShopifyProductDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CB52F4CD5A700123574 /* ShopifyProductDataSource.swift */; };
+		25017CB72F4CD5BC00123574 /* ShopifyProductDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CB52F4CD5A700123574 /* ShopifyProductDataSource.swift */; };
+		25017CB92F4CD71F00123574 /* ShopifyProductServiceDispatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CB82F4CD71300123574 /* ShopifyProductServiceDispatch.swift */; };
+		25017CBA2F4CD71F00123574 /* ShopifyProductServiceDispatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CB82F4CD71300123574 /* ShopifyProductServiceDispatch.swift */; };
+		25017CBC2F4CD7EF00123574 /* ShopifyProductData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CBB2F4CD7E100123574 /* ShopifyProductData.swift */; };
+		25017CBD2F4CD7EF00123574 /* ShopifyProductData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CBB2F4CD7E100123574 /* ShopifyProductData.swift */; };
+		25017CC02F4CD82C00123574 /* ShopifyProductDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CBF2F4CD82100123574 /* ShopifyProductDetail.swift */; };
+		25017CC12F4CD82C00123574 /* ShopifyProductDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CBF2F4CD82100123574 /* ShopifyProductDetail.swift */; };
+		25017CC42F4CD90600123574 /* ShopifyProductRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CC32F4CD8F400123574 /* ShopifyProductRepository.swift */; };
+		25017CC52F4CD90600123574 /* ShopifyProductRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CC32F4CD8F400123574 /* ShopifyProductRepository.swift */; };
+		25017CC92F4CE2F900123574 /* ShopifyVariant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CC82F4CE2F900123574 /* ShopifyVariant.swift */; };
+		25017CCA2F4CE2F900123574 /* ShopifyProductImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CC72F4CE2F900123574 /* ShopifyProductImage.swift */; };
+		25017CCB2F4CE30500123574 /* ShopifyProductImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CC72F4CE2F900123574 /* ShopifyProductImage.swift */; };
+		25017CCC2F4CE30A00123574 /* ShopifyVariant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CC82F4CE2F900123574 /* ShopifyVariant.swift */; };
+		25017CCF2F4CE36D00123574 /* ShopifyProductDataDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CCE2F4CE36300123574 /* ShopifyProductDataDTO.swift */; };
+		25017CD02F4CE36D00123574 /* ShopifyProductDataDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CCE2F4CE36300123574 /* ShopifyProductDataDTO.swift */; };
+		25017CD22F4CE44E00123574 /* ShopifyProductDetailDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CD12F4CE44D00123574 /* ShopifyProductDetailDTO.swift */; };
+		25017CD32F4CE44E00123574 /* ShopifyProductDetailDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CD12F4CE44D00123574 /* ShopifyProductDetailDTO.swift */; };
+		25017CD52F4CE47F00123574 /* ShopifyProductImageDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CD42F4CE47E00123574 /* ShopifyProductImageDTO.swift */; };
+		25017CD62F4CE47F00123574 /* ShopifyProductImageDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CD42F4CE47E00123574 /* ShopifyProductImageDTO.swift */; };
+		25017CD82F4CE49B00123574 /* ShopifyVariantDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CD72F4CE49900123574 /* ShopifyVariantDTO.swift */; };
+		25017CD92F4CE49B00123574 /* ShopifyVariantDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CD72F4CE49900123574 /* ShopifyVariantDTO.swift */; };
+		25017CDC2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CDB2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift */; };
+		25017CDD2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CDB2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift */; };
+		25017CDF2F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CDE2F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift */; };
+		25017CE02F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CDE2F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift */; };
+		25017CE32F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CE22F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift */; };
+		25017CE42F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CE22F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift */; };
+		25017CE62F4CE5B800123574 /* ShopifyVariantDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CE52F4CE5B700123574 /* ShopifyVariantDTO+Mapper.swift */; };
+		25017CE72F4CE5B800123574 /* ShopifyVariantDTO+Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CE52F4CE5B700123574 /* ShopifyVariantDTO+Mapper.swift */; };
+		25017CEA2F4CE65200123574 /* DomainRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CE92F4CE65100123574 /* DomainRepresentable.swift */; };
+		25017CEB2F4CE65200123574 /* DomainRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CE92F4CE65100123574 /* DomainRepresentable.swift */; };
+		25017CF12F4D1F8D00123574 /* AlamofireNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CED2F4D1F8D00123574 /* AlamofireNetworkClient.swift */; };
+		25017CF22F4D1F8D00123574 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CF02F4D1F8D00123574 /* NetworkClient.swift */; };
+		25017CF32F4D1F8D00123574 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CEE2F4D1F8D00123574 /* APIError.swift */; };
+		25017CF42F4D1F8D00123574 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CEF2F4D1F8D00123574 /* AppConfiguration.swift */; };
+		25017CF52F4D1F8D00123574 /* AlamofireNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CED2F4D1F8D00123574 /* AlamofireNetworkClient.swift */; };
+		25017CF62F4D1F8D00123574 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CF02F4D1F8D00123574 /* NetworkClient.swift */; };
+		25017CF72F4D1F8D00123574 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CEE2F4D1F8D00123574 /* APIError.swift */; };
+		25017CF82F4D1F8D00123574 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25017CEF2F4D1F8D00123574 /* AppConfiguration.swift */; };
+		250424702F4E9C3E00957A39 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 2504246F2F4E9C3E00957A39 /* Alamofire */; };
+		250424922F4EB14D00957A39 /* ShopifyNavigationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424912F4EB13C00957A39 /* ShopifyNavigationCoordinator.swift */; };
+		250424932F4EB14D00957A39 /* ShopifyNavigationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424912F4EB13C00957A39 /* ShopifyNavigationCoordinator.swift */; };
+		250424952F4EC3B100957A39 /* ShopifyRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424942F4EC3A300957A39 /* ShopifyRouter.swift */; };
+		250424962F4EC3B100957A39 /* ShopifyRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424942F4EC3A300957A39 /* ShopifyRouter.swift */; };
+		250424982F4EC80100957A39 /* ShopifyNavigationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424972F4EC69900957A39 /* ShopifyNavigationRouter.swift */; };
+		250424992F4EC80100957A39 /* ShopifyNavigationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424972F4EC69900957A39 /* ShopifyNavigationRouter.swift */; };
+		2504249D2F4ECCEF00957A39 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2504249C2F4ECCEA00957A39 /* HomeView.swift */; };
+		2504249E2F4ECCEF00957A39 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2504249C2F4ECCEA00957A39 /* HomeView.swift */; };
+		250424A02F4ECD0E00957A39 /* DetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2504249F2F4ECD0700957A39 /* DetailsView.swift */; };
+		250424A12F4ECD0E00957A39 /* DetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2504249F2F4ECD0700957A39 /* DetailsView.swift */; };
+		250424A32F4ED2C000957A39 /* ShopifyNavigationStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424A22F4ED2B500957A39 /* ShopifyNavigationStack.swift */; };
+		250424A42F4ED2C000957A39 /* ShopifyNavigationStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424A22F4ED2B500957A39 /* ShopifyNavigationStack.swift */; };
+		250424A62F4EDC3B00957A39 /* ShopifyProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424A52F4EDC3B00957A39 /* ShopifyProductViewModel.swift */; };
+		250424A72F4EDC3B00957A39 /* ShopifyProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424A52F4EDC3B00957A39 /* ShopifyProductViewModel.swift */; };
+		250424AD2F4EDE6D00957A39 /* ShopifyCartItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424AC2F4EDE6D00957A39 /* ShopifyCartItem.swift */; };
+		250424AE2F4EDE6D00957A39 /* ShopifyCartItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424AC2F4EDE6D00957A39 /* ShopifyCartItem.swift */; };
+		250424B12F4EE04000957A39 /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B02F4EE04000957A39 /* CartView.swift */; };
+		250424B22F4EE04000957A39 /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B02F4EE04000957A39 /* CartView.swift */; };
+		250424B82F4EE09700957A39 /* CartBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B42F4EE09700957A39 /* CartBadge.swift */; };
+		250424B92F4EE09700957A39 /* ProductCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B52F4EE09700957A39 /* ProductCard.swift */; };
+		250424BA2F4EE09700957A39 /* VariantPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B72F4EE09700957A39 /* VariantPicker.swift */; };
+		250424BB2F4EE09700957A39 /* RemoteImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B62F4EE09700957A39 /* RemoteImage.swift */; };
+		250424BC2F4EE09700957A39 /* CartBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B42F4EE09700957A39 /* CartBadge.swift */; };
+		250424BD2F4EE09700957A39 /* ProductCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B52F4EE09700957A39 /* ProductCard.swift */; };
+		250424BE2F4EE09700957A39 /* VariantPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B72F4EE09700957A39 /* VariantPicker.swift */; };
+		250424BF2F4EE09700957A39 /* RemoteImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250424B62F4EE09700957A39 /* RemoteImage.swift */; };
+		250424C42F4EE8A000957A39 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 250424C32F4EE8A000957A39 /* Alamofire */; };
+		25B338C52F4AACE50016C1CC /* ShopifyClip-iOS.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 25B338B92F4AACE50016C1CC /* ShopifyClip-iOS.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		25B338C32F4AACE50016C1CC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 254831232F4AABBC00B85154 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 25B338B82F4AACE50016C1CC;
+			remoteInfo = "ShopifyClip-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		25B338C62F4AACE50016C1CC /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				25B338C52F4AACE50016C1CC /* ShopifyClip-iOS.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		25017CAB2F4BDA5800123574 /* SharedAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = SharedAssets.xcassets; sourceTree = "<group>"; };
+		25017CB22F4CD40400123574 /* ShopifyProductEndPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductEndPoint.swift; sourceTree = "<group>"; };
+		25017CB52F4CD5A700123574 /* ShopifyProductDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductDataSource.swift; sourceTree = "<group>"; };
+		25017CB82F4CD71300123574 /* ShopifyProductServiceDispatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductServiceDispatch.swift; sourceTree = "<group>"; };
+		25017CBB2F4CD7E100123574 /* ShopifyProductData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductData.swift; sourceTree = "<group>"; };
+		25017CBF2F4CD82100123574 /* ShopifyProductDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductDetail.swift; sourceTree = "<group>"; };
+		25017CC32F4CD8F400123574 /* ShopifyProductRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductRepository.swift; sourceTree = "<group>"; };
+		25017CC72F4CE2F900123574 /* ShopifyProductImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductImage.swift; sourceTree = "<group>"; };
+		25017CC82F4CE2F900123574 /* ShopifyVariant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyVariant.swift; sourceTree = "<group>"; };
+		25017CCE2F4CE36300123574 /* ShopifyProductDataDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductDataDTO.swift; sourceTree = "<group>"; };
+		25017CD12F4CE44D00123574 /* ShopifyProductDetailDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductDetailDTO.swift; sourceTree = "<group>"; };
+		25017CD42F4CE47E00123574 /* ShopifyProductImageDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductImageDTO.swift; sourceTree = "<group>"; };
+		25017CD72F4CE49900123574 /* ShopifyVariantDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyVariantDTO.swift; sourceTree = "<group>"; };
+		25017CDB2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShopifyProductDataDTO+Mapper.swift"; sourceTree = "<group>"; };
+		25017CDE2F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShopifyProductDetailDTO+Mapper.swift"; sourceTree = "<group>"; };
+		25017CE22F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShopifyProductImageDTO+Mapper.swift"; sourceTree = "<group>"; };
+		25017CE52F4CE5B700123574 /* ShopifyVariantDTO+Mapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShopifyVariantDTO+Mapper.swift"; sourceTree = "<group>"; };
+		25017CE92F4CE65100123574 /* DomainRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainRepresentable.swift; sourceTree = "<group>"; };
+		25017CED2F4D1F8D00123574 /* AlamofireNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkClient.swift; sourceTree = "<group>"; };
+		25017CEE2F4D1F8D00123574 /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		25017CEF2F4D1F8D00123574 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		25017CF02F4D1F8D00123574 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		250424912F4EB13C00957A39 /* ShopifyNavigationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyNavigationCoordinator.swift; sourceTree = "<group>"; };
+		250424942F4EC3A300957A39 /* ShopifyRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyRouter.swift; sourceTree = "<group>"; };
+		250424972F4EC69900957A39 /* ShopifyNavigationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyNavigationRouter.swift; sourceTree = "<group>"; };
+		2504249C2F4ECCEA00957A39 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		2504249F2F4ECD0700957A39 /* DetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailsView.swift; sourceTree = "<group>"; };
+		250424A22F4ED2B500957A39 /* ShopifyNavigationStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyNavigationStack.swift; sourceTree = "<group>"; };
+		250424A52F4EDC3B00957A39 /* ShopifyProductViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyProductViewModel.swift; sourceTree = "<group>"; };
+		250424AC2F4EDE6D00957A39 /* ShopifyCartItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopifyCartItem.swift; sourceTree = "<group>"; };
+		250424B02F4EE04000957A39 /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		250424B42F4EE09700957A39 /* CartBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartBadge.swift; sourceTree = "<group>"; };
+		250424B52F4EE09700957A39 /* ProductCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCard.swift; sourceTree = "<group>"; };
+		250424B62F4EE09700957A39 /* RemoteImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteImage.swift; sourceTree = "<group>"; };
+		250424B72F4EE09700957A39 /* VariantPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VariantPicker.swift; sourceTree = "<group>"; };
+		2548312B2F4AABBC00B85154 /* Reactiv-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Reactiv-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		25B338B92F4AACE50016C1CC /* ShopifyClip-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ShopifyClip-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		250424C12F4EE85A00957A39 /* Exceptions for "ShopifyClip-iOS" folder in "Reactiv-iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ShopifyClipRouteStore.swift,
+			);
+			target = 2548312A2F4AABBC00B85154 /* Reactiv-iOS */;
+		};
+		25B338C92F4AACE50016C1CC /* Exceptions for "ShopifyClip-iOS" folder in "ShopifyClip-iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 25B338B82F4AACE50016C1CC /* ShopifyClip-iOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2548312D2F4AABBC00B85154 /* Reactiv-iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Reactiv-iOS";
+			sourceTree = "<group>";
+		};
+		25B338BA2F4AACE50016C1CC /* ShopifyClip-iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				250424C12F4EE85A00957A39 /* Exceptions for "ShopifyClip-iOS" folder in "Reactiv-iOS" target */,
+				25B338C92F4AACE50016C1CC /* Exceptions for "ShopifyClip-iOS" folder in "ShopifyClip-iOS" target */,
+			);
+			path = "ShopifyClip-iOS";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		254831282F4AABBC00B85154 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				250424C42F4EE8A000957A39 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25B338B62F4AACE50016C1CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				250424702F4E9C3E00957A39 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		25017CBE2F4CD81100123574 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				250424AC2F4EDE6D00957A39 /* ShopifyCartItem.swift */,
+				25017CBB2F4CD7E100123574 /* ShopifyProductData.swift */,
+				25017CBF2F4CD82100123574 /* ShopifyProductDetail.swift */,
+				25017CC72F4CE2F900123574 /* ShopifyProductImage.swift */,
+				25017CC82F4CE2F900123574 /* ShopifyVariant.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		25017CC22F4CD8BE00123574 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				25017CC32F4CD8F400123574 /* ShopifyProductRepository.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		25017CC62F4CDA3100123574 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				25017CB22F4CD40400123574 /* ShopifyProductEndPoint.swift */,
+				25017CB52F4CD5A700123574 /* ShopifyProductDataSource.swift */,
+				25017CB82F4CD71300123574 /* ShopifyProductServiceDispatch.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		25017CCD2F4CE34200123574 /* DTO */ = {
+			isa = PBXGroup;
+			children = (
+				25017CCE2F4CE36300123574 /* ShopifyProductDataDTO.swift */,
+				25017CD12F4CE44D00123574 /* ShopifyProductDetailDTO.swift */,
+				25017CD42F4CE47E00123574 /* ShopifyProductImageDTO.swift */,
+				25017CD72F4CE49900123574 /* ShopifyVariantDTO.swift */,
+			);
+			path = DTO;
+			sourceTree = "<group>";
+		};
+		25017CDA2F4CE4E500123574 /* Mapper */ = {
+			isa = PBXGroup;
+			children = (
+				25017CDB2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift */,
+				25017CDE2F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift */,
+				25017CE22F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift */,
+				25017CE52F4CE5B700123574 /* ShopifyVariantDTO+Mapper.swift */,
+			);
+			path = Mapper;
+			sourceTree = "<group>";
+		};
+		25017CE82F4CE63800123574 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				25017CE92F4CE65100123574 /* DomainRepresentable.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		25017CEC2F4D1F7500123574 /* NetworkLayer */ = {
+			isa = PBXGroup;
+			children = (
+				25017CED2F4D1F8D00123574 /* AlamofireNetworkClient.swift */,
+				25017CEE2F4D1F8D00123574 /* APIError.swift */,
+				25017CEF2F4D1F8D00123574 /* AppConfiguration.swift */,
+				25017CF02F4D1F8D00123574 /* NetworkClient.swift */,
+			);
+			path = NetworkLayer;
+			sourceTree = "<group>";
+		};
+		2504248F2F4EAF3000957A39 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				250424B32F4EE08900957A39 /* Common */,
+				250424AF2F4EE02F00957A39 /* Cart */,
+				250424A52F4EDC3B00957A39 /* ShopifyProductViewModel.swift */,
+				2504249B2F4ECCDD00957A39 /* Details */,
+				2504249A2F4ECCD700957A39 /* Home */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		250424902F4EB12600957A39 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				250424A22F4ED2B500957A39 /* ShopifyNavigationStack.swift */,
+				250424912F4EB13C00957A39 /* ShopifyNavigationCoordinator.swift */,
+				250424942F4EC3A300957A39 /* ShopifyRouter.swift */,
+				250424972F4EC69900957A39 /* ShopifyNavigationRouter.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		2504249A2F4ECCD700957A39 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				2504249C2F4ECCEA00957A39 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		2504249B2F4ECCDD00957A39 /* Details */ = {
+			isa = PBXGroup;
+			children = (
+				2504249F2F4ECD0700957A39 /* DetailsView.swift */,
+			);
+			path = Details;
+			sourceTree = "<group>";
+		};
+		250424AF2F4EE02F00957A39 /* Cart */ = {
+			isa = PBXGroup;
+			children = (
+				250424B02F4EE04000957A39 /* CartView.swift */,
+			);
+			path = Cart;
+			sourceTree = "<group>";
+		};
+		250424B32F4EE08900957A39 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				250424B42F4EE09700957A39 /* CartBadge.swift */,
+				250424B52F4EE09700957A39 /* ProductCard.swift */,
+				250424B62F4EE09700957A39 /* RemoteImage.swift */,
+				250424B72F4EE09700957A39 /* VariantPicker.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		250424C22F4EE8A000957A39 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		254831222F4AABBC00B85154 = {
+			isa = PBXGroup;
+			children = (
+				2548312D2F4AABBC00B85154 /* Reactiv-iOS */,
+				25B338BA2F4AACE50016C1CC /* ShopifyClip-iOS */,
+				A1B2C3D42F4C000100000004 /* Shared */,
+				250424C22F4EE8A000957A39 /* Frameworks */,
+				2548312C2F4AABBC00B85154 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2548312C2F4AABBC00B85154 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2548312B2F4AABBC00B85154 /* Reactiv-iOS.app */,
+				25B338B92F4AACE50016C1CC /* ShopifyClip-iOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1B2C3D42F4C000100000004 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				250424902F4EB12600957A39 /* Navigation */,
+				2504248F2F4EAF3000957A39 /* Screens */,
+				25017CEC2F4D1F7500123574 /* NetworkLayer */,
+				25017CE82F4CE63800123574 /* Protocol */,
+				25017CC62F4CDA3100123574 /* Data */,
+				25017CC22F4CD8BE00123574 /* Domain */,
+				25017CDA2F4CE4E500123574 /* Mapper */,
+				25017CCD2F4CE34200123574 /* DTO */,
+				25017CBE2F4CD81100123574 /* Entities */,
+				25017CAB2F4BDA5800123574 /* SharedAssets.xcassets */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2548312A2F4AABBC00B85154 /* Reactiv-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 254831362F4AABBD00B85154 /* Build configuration list for PBXNativeTarget "Reactiv-iOS" */;
+			buildPhases = (
+				254831272F4AABBC00B85154 /* Sources */,
+				254831282F4AABBC00B85154 /* Frameworks */,
+				254831292F4AABBC00B85154 /* Resources */,
+				25B338C62F4AACE50016C1CC /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				25B338C42F4AACE50016C1CC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2548312D2F4AABBC00B85154 /* Reactiv-iOS */,
+			);
+			name = "Reactiv-iOS";
+			packageProductDependencies = (
+				250424C32F4EE8A000957A39 /* Alamofire */,
+			);
+			productName = "Reactiv-iOS";
+			productReference = 2548312B2F4AABBC00B85154 /* Reactiv-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		25B338B82F4AACE50016C1CC /* ShopifyClip-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25B338CA2F4AACE50016C1CC /* Build configuration list for PBXNativeTarget "ShopifyClip-iOS" */;
+			buildPhases = (
+				25B338B52F4AACE50016C1CC /* Sources */,
+				25B338B62F4AACE50016C1CC /* Frameworks */,
+				25B338B72F4AACE50016C1CC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				25B338BA2F4AACE50016C1CC /* ShopifyClip-iOS */,
+			);
+			name = "ShopifyClip-iOS";
+			packageProductDependencies = (
+				2504246F2F4E9C3E00957A39 /* Alamofire */,
+			);
+			productName = "ShopifyClip-iOS";
+			productReference = 25B338B92F4AACE50016C1CC /* ShopifyClip-iOS.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		254831232F4AABBC00B85154 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					2548312A2F4AABBC00B85154 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					25B338B82F4AACE50016C1CC = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 254831262F4AABBC00B85154 /* Build configuration list for PBXProject "Reactiv-iOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 254831222F4AABBC00B85154;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2504246E2F4E9C3E00957A39 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2548312C2F4AABBC00B85154 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2548312A2F4AABBC00B85154 /* Reactiv-iOS */,
+				25B338B82F4AACE50016C1CC /* ShopifyClip-iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		254831292F4AABBC00B85154 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25017CAD2F4BDA5800123574 /* SharedAssets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25B338B72F4AACE50016C1CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25017CAC2F4BDA5800123574 /* SharedAssets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		254831272F4AABBC00B85154 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				250424BC2F4EE09700957A39 /* CartBadge.swift in Sources */,
+				250424BD2F4EE09700957A39 /* ProductCard.swift in Sources */,
+				250424BE2F4EE09700957A39 /* VariantPicker.swift in Sources */,
+				250424BF2F4EE09700957A39 /* RemoteImage.swift in Sources */,
+				25017CCB2F4CE30500123574 /* ShopifyProductImage.swift in Sources */,
+				2504249D2F4ECCEF00957A39 /* HomeView.swift in Sources */,
+				250424AE2F4EDE6D00957A39 /* ShopifyCartItem.swift in Sources */,
+				250424A72F4EDC3B00957A39 /* ShopifyProductViewModel.swift in Sources */,
+				250424A02F4ECD0E00957A39 /* DetailsView.swift in Sources */,
+				250424B12F4EE04000957A39 /* CartView.swift in Sources */,
+				250424A42F4ED2C000957A39 /* ShopifyNavigationStack.swift in Sources */,
+				25017CC52F4CD90600123574 /* ShopifyProductRepository.swift in Sources */,
+				25017CDD2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift in Sources */,
+				25017CCC2F4CE30A00123574 /* ShopifyVariant.swift in Sources */,
+				25017CB92F4CD71F00123574 /* ShopifyProductServiceDispatch.swift in Sources */,
+				250424962F4EC3B100957A39 /* ShopifyRouter.swift in Sources */,
+				25017CEB2F4CE65200123574 /* DomainRepresentable.swift in Sources */,
+				25017CF52F4D1F8D00123574 /* AlamofireNetworkClient.swift in Sources */,
+				25017CF62F4D1F8D00123574 /* NetworkClient.swift in Sources */,
+				25017CF72F4D1F8D00123574 /* APIError.swift in Sources */,
+				25017CF82F4D1F8D00123574 /* AppConfiguration.swift in Sources */,
+				25017CBD2F4CD7EF00123574 /* ShopifyProductData.swift in Sources */,
+				25017CE62F4CE5B800123574 /* ShopifyVariantDTO+Mapper.swift in Sources */,
+				25017CD82F4CE49B00123574 /* ShopifyVariantDTO.swift in Sources */,
+				25017CD02F4CE36D00123574 /* ShopifyProductDataDTO.swift in Sources */,
+				250424922F4EB14D00957A39 /* ShopifyNavigationCoordinator.swift in Sources */,
+				25017CC02F4CD82C00123574 /* ShopifyProductDetail.swift in Sources */,
+				25017CE02F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift in Sources */,
+				25017CE32F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift in Sources */,
+				250424982F4EC80100957A39 /* ShopifyNavigationRouter.swift in Sources */,
+				25017CB72F4CD5BC00123574 /* ShopifyProductDataSource.swift in Sources */,
+				25017CB42F4CD42300123574 /* ShopifyProductEndPoint.swift in Sources */,
+				25017CD52F4CE47F00123574 /* ShopifyProductImageDTO.swift in Sources */,
+				25017CD32F4CE44E00123574 /* ShopifyProductDetailDTO.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25B338B52F4AACE50016C1CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				250424A62F4EDC3B00957A39 /* ShopifyProductViewModel.swift in Sources */,
+				25017CC92F4CE2F900123574 /* ShopifyVariant.swift in Sources */,
+				25017CCA2F4CE2F900123574 /* ShopifyProductImage.swift in Sources */,
+				250424992F4EC80100957A39 /* ShopifyNavigationRouter.swift in Sources */,
+				25017CC42F4CD90600123574 /* ShopifyProductRepository.swift in Sources */,
+				25017CD62F4CE47F00123574 /* ShopifyProductImageDTO.swift in Sources */,
+				25017CDF2F4CE55A00123574 /* ShopifyProductDetailDTO+Mapper.swift in Sources */,
+				2504249E2F4ECCEF00957A39 /* HomeView.swift in Sources */,
+				25017CD22F4CE44E00123574 /* ShopifyProductDetailDTO.swift in Sources */,
+				25017CDC2F4CE50100123574 /* ShopifyProductDataDTO+Mapper.swift in Sources */,
+				25017CE42F4CE58400123574 /* ShopifyProductImageDTO+Mapper.swift in Sources */,
+				250424A12F4ECD0E00957A39 /* DetailsView.swift in Sources */,
+				250424B22F4EE04000957A39 /* CartView.swift in Sources */,
+				25017CBC2F4CD7EF00123574 /* ShopifyProductData.swift in Sources */,
+				25017CCF2F4CE36D00123574 /* ShopifyProductDataDTO.swift in Sources */,
+				250424952F4EC3B100957A39 /* ShopifyRouter.swift in Sources */,
+				250424AD2F4EDE6D00957A39 /* ShopifyCartItem.swift in Sources */,
+				250424A32F4ED2C000957A39 /* ShopifyNavigationStack.swift in Sources */,
+				25017CEA2F4CE65200123574 /* DomainRepresentable.swift in Sources */,
+				25017CB32F4CD42300123574 /* ShopifyProductEndPoint.swift in Sources */,
+				25017CD92F4CE49B00123574 /* ShopifyVariantDTO.swift in Sources */,
+				250424B82F4EE09700957A39 /* CartBadge.swift in Sources */,
+				250424B92F4EE09700957A39 /* ProductCard.swift in Sources */,
+				250424BA2F4EE09700957A39 /* VariantPicker.swift in Sources */,
+				250424BB2F4EE09700957A39 /* RemoteImage.swift in Sources */,
+				25017CC12F4CD82C00123574 /* ShopifyProductDetail.swift in Sources */,
+				25017CE72F4CE5B800123574 /* ShopifyVariantDTO+Mapper.swift in Sources */,
+				25017CBA2F4CD71F00123574 /* ShopifyProductServiceDispatch.swift in Sources */,
+				25017CF12F4D1F8D00123574 /* AlamofireNetworkClient.swift in Sources */,
+				25017CF22F4D1F8D00123574 /* NetworkClient.swift in Sources */,
+				250424932F4EB14D00957A39 /* ShopifyNavigationCoordinator.swift in Sources */,
+				25017CF32F4D1F8D00123574 /* APIError.swift in Sources */,
+				25017CF42F4D1F8D00123574 /* AppConfiguration.swift in Sources */,
+				25017CB62F4CD5BC00123574 /* ShopifyProductDataSource.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		25B338C42F4AACE50016C1CC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 25B338B82F4AACE50016C1CC /* ShopifyClip-iOS */;
+			targetProxy = 25B338C32F4AACE50016C1CC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		254831342F4AABBD00B85154 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = UV963MQ5NK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		254831352F4AABBD00B85154 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = UV963MQ5NK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		254831372F4AABBD00B85154 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W4422JCH62;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.interview.reactiv-ios.main";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		254831382F4AABBD00B85154 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W4422JCH62;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.interview.reactiv-ios.main";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		25B338C72F4AACE50016C1CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ShopifyClip-iOS/ShopifyClip_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W4422JCH62;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ShopifyClip-iOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Shopify Clip";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.interview.reactiv-ios.main.shopifyclip";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		25B338C82F4AACE50016C1CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ShopifyClip-iOS/ShopifyClip_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W4422JCH62;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ShopifyClip-iOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Shopify Clip";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.interview.reactiv-ios.main.shopifyclip";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		254831262F4AABBC00B85154 /* Build configuration list for PBXProject "Reactiv-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				254831342F4AABBD00B85154 /* Debug */,
+				254831352F4AABBD00B85154 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		254831362F4AABBD00B85154 /* Build configuration list for PBXNativeTarget "Reactiv-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				254831372F4AABBD00B85154 /* Debug */,
+				254831382F4AABBD00B85154 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		25B338CA2F4AACE50016C1CC /* Build configuration list for PBXNativeTarget "ShopifyClip-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25B338C72F4AACE50016C1CC /* Debug */,
+				25B338C82F4AACE50016C1CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2504246E2F4E9C3E00957A39 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.11.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2504246F2F4E9C3E00957A39 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2504246E2F4E9C3E00957A39 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		250424C32F4EE8A000957A39 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2504246E2F4E9C3E00957A39 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 254831232F4AABBC00B85154 /* Project object */;
+}
