@@ -1,5 +1,10 @@
 ## About the Project Source code
 
+## Environment & Tools
+- Xcode Version 26.2 (17C52)
+- iOS iPhone Simulator 17 Pro (iOS26)
+
+
 ## How I Used AI
 - Used AI to build  only UI and get some design(UX/UI) (for example: collection view on Home Screen and detail screen).
 - Used AI to speedup the work with my design and though process.
